@@ -4,7 +4,7 @@ Type that provides collection of all of its values.
 protocol CaseIterable
 ```
 
-Typically enums without associated values conform to `CaseIterable`. Access collection of all of type's cases, in order declared, with `allCases` property.
+Typically enums without associated values conform to `CaseIterable`. Access collection of type's cases, in order declared, with `allCases` property.
 
 ```swift
 enum CompassDirection: CaseIterable {
